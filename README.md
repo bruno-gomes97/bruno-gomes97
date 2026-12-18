@@ -24,7 +24,7 @@ Atuo no desenvolvimento de soluções completas utilizando **React + Vite no Fro
 
 **Front-end:** TypeScript, JavaScript, React, Next.js, Tailwind.
 
-**Back-end:** Next.js, Java Spring Framework.
+**Back-end:** Java Spring Framework.
 
 **Database:** SQL, Postgres, Supabase.
 
